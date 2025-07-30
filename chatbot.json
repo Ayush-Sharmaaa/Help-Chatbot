@@ -1,0 +1,19 @@
+{
+  "Help Topics": {
+    "Login Issues": {
+      "I forgot my password": "You can reset your password by clicking 'Forgot Password' on the login page.",
+      "I can't log in": "Make sure you're using the correct email and password. You can also try resetting your password.",
+      "Go Back": "main"
+    },
+    "Order Issues": {
+      "Where is my order?": "Go to 'My Orders' to track your delivery. You will see the estimated delivery date there.",
+      "I want to cancel my order": "Click on the specific order in 'My Orders' and choose 'Cancel Order'.",
+      "Go Back": "main"
+    },
+    "Account Settings": {
+      "How to change my email?": "Go to Account > Settings > Change Email.",
+      "How to delete my account?": "Contact customer care to permanently delete your account.",
+      "Go Back": "main"
+    }
+  }
+}
