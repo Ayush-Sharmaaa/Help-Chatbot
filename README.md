@@ -159,8 +159,6 @@ Some features I would like to add in the future:
 
 **Ayush Sharma**
 
-M.Tech in Artificial Intelligence & Machine Learning (IIT Madras)
-
 GitHub: https://github.com/Ayush-Sharmaaa
 
 ---
