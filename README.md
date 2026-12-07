@@ -80,7 +80,6 @@ When a user selects an option, the chatbot either:
 
 - Navigates to another level in the chat flow
 - Displays the corresponding solution
-
 This creates a simple decision-tree chatbot experience.
 
 ---
