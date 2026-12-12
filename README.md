@@ -158,6 +158,8 @@ Some features I would like to add in the future:
 
 **Ayush Sharma**
 
+Engineering in AI & Machine Learning 
+
 GitHub: https://github.com/Ayush-Sharmaaa
 
 ---
